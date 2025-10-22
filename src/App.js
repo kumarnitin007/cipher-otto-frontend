@@ -93,7 +93,7 @@ const cipherAlgorithms = {
     name: 'Aristocrat Cipher',
     description: 'Monoalphabetic substitution preserving word spaces',
     key: 'ZEBRASCDFGHIJKLMNOPQTUVWXY',
-    youtubeUrl: 'https://www.youtube.com/watch?v=YOUR_VIDEO_ID', // Replace with your video
+    youtubeUrl: 'https://www.youtube.com/watch?v=YOUR_VIDEO_ID_1', // Replace with your video
     encrypt: (text) => {
       const plain = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
       const key = cipherAlgorithms.aristocrat.key;
@@ -121,7 +121,7 @@ const cipherAlgorithms = {
     name: 'Nihilist Cipher',
     description: 'Uses Polybius square with numerical key addition',
     requiresKeys: true,
-    youtubeUrl: 'https://www.youtube.com/watch?v=YOUR_VIDEO_ID', // Replace with your video
+    youtubeUrl: 'https://www.youtube.com/watch?v=YOUR_VIDEO_ID_2', // Replace with your video
     encrypt: (text, keyword = 'CRYPTO', polybiusKey = 'CRYPTO') => {
       // Create Polybius square from key
       const createSquare = (key) => {
@@ -203,7 +203,7 @@ const cipherAlgorithms = {
   affine: {
     name: 'Affine Cipher',
     description: 'Uses mathematical formula: E(x) = (ax + b) mod 26',
-    youtubeUrl: 'https://www.youtube.com/watch?v=YOUR_VIDEO_ID', // Replace with your video
+    youtubeUrl: 'https://www.youtube.com/watch?v=YOUR_VIDEO_ID_3', // Replace with your video
     encrypt: (text, a = 5, b = 8) => {
       return text.split('').map(char => {
         if (char.match(/[a-z]/i)) {
@@ -222,7 +222,7 @@ const cipherAlgorithms = {
   baconian: {
     name: 'Baconian Cipher',
     description: 'Encodes letters as sequences of A and B',
-    youtubeUrl: 'https://www.youtube.com/watch?v=YOUR_VIDEO_ID', // Replace with your video
+    youtubeUrl: 'https://www.youtube.com/watch?v=YOUR_VIDEO_ID_4', // Replace with your video
     encrypt: (text) => {
       const bacon = {
         'A': 'AAAAA', 'B': 'AAAAB', 'C': 'AAABA', 'D': 'AAABB', 'E': 'AABAA',
